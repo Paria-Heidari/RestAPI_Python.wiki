@@ -29,6 +29,6 @@ After creating the virtual environment, installing the packages after activation
 
 * http://localhost:5001/measure/all Shows all the meters in an "in-memory array"
 
-<img width="100" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allm.png">
+<img width="200" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allm.png">
 
 
