@@ -27,8 +27,12 @@ After creating the virtual environment, installing the packages after activation
 
 # Create routes
 
-* http://localhost:5001/measure/all Shows all the meters in an "in-memory array"
+* http://localhost:5001/measure/all Shows all the meters in an "in-memory array".
 
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allm.png">
+
+* http://localhost:5001/measure/meters/<m_id> Shows details of meters whose meter_id is 
+
+<img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/meter_id.png">
 
 
