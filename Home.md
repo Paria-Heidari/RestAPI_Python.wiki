@@ -20,7 +20,9 @@ After creating the virtual environment, installing the packages after activation
 
 * In the project directory
 > `virtualenv venv`
+
 > `source venv/bin/activate`
+
 > `pip install flask flask-jsonpify flask-sqlalchemy flask-restful`
 
 # Create routes
