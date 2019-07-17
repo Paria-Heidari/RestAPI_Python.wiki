@@ -5,7 +5,7 @@ Requirments:
 * [Installing dependencies](#Installing-dependencies)
 * [Create a Virtual Environment](#create-a-virtual-environment)
 * [Create routes](#Create-routes)
-* [Debugging react-native code](#Debugging-react-native-code)
+* [Postman](#Postman)
 * [Steps](#Steps)
 * [Creating Mobile ToDo App](#Creating-Mobile-ToDo-App)
 
@@ -46,8 +46,15 @@ Shows details of meters whose meter_id is "nsd99f".
 There is a query that shows usages of a week for all meters. The format of the date should be "%Y-%m-%d".
 <img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allmeter.png">
 
-* http://localhost:5001/measure/query/eachM?eterID=2aea445&From=2018-08-09&to=2018-08-16
+* http://localhost:5001/measure/query/eachM?meterID=2aea445&From=2018-08-09&to=2018-08-16
 The format of the date should be "%Y-%m-%d".
 <img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/each_meter.png">
+
+
+# Postman
+Installing postman to be used to send requests to API Endpoints.
+Body > raw > Json
+<img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/post_all.png">
+
 
 
