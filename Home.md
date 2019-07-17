@@ -27,22 +27,27 @@ After creating the virtual environment, installing the packages after activation
 
 # Create routes
 
-* http://localhost:5001/measure/all Shows all the meters in an "in-memory array".
+* http://localhost:5001/measure/all 
+Shows all the meters in an "in-memory array".
 
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allm.png">
 
-* http://localhost:5001/measure/meters/2aea445 Shows details of meters whose meter_id is "2aea444".
+* http://localhost:5001/measure/meters/2aea445 
+Shows details of meters whose meter_id is "2aea444".
 
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/meter_id.png">
 
-* http://localhost:5001/measure/meters/customer/nsd98f Shows details of meters whose meter_id is "nsd99f".
+* http://localhost:5001/measure/meters/customer/nsd98f 
+Shows details of meters whose meter_id is "nsd99f".
 
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/customer_id.png">
 
-* http://localhost:5001/measure/query?From=2018-08-09&to=2018-08-16 There is a query that shows usages of a week for all meters. The format of the date should be "%Y-%m-%d".
+* http://localhost:5001/measure/query?From=2018-08-09&to=2018-08-16 
+There is a query that shows usages of a week for all meters. The format of the date should be "%Y-%m-%d".
 <img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allmeter.png">
 
-* http://localhost:5001/measure/query/eachM?eterID=2aea445&From=2018-08-09&to=2018-08-16 Shows usage of a week for all meters. The format of the date should be "%Y-%m-%d".
+* http://localhost:5001/measure/query/eachM?eterID=2aea445&From=2018-08-09&to=2018-08-16
+The format of the date should be "%Y-%m-%d".
 <img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/each_meter.png">
 
 
