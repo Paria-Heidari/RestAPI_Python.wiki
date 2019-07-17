@@ -54,8 +54,10 @@ The format of the date should be "%Y-%m-%d".
 # Postman
 Installing postman to be used to send requests to API Endpoints. 
 Body > raw > Json
-* Example : Send request to http://localhost:5001/measure/all 
+* Example : 'POST' Sent request to http://localhost:5001/measure/all 
 <img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/post_all.png">
 
+* Example : 'GET' data from http://localhost:5001/measure/all 
+<img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/get_all.png">
 
 
