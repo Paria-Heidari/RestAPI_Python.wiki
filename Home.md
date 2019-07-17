@@ -39,7 +39,10 @@ After creating the virtual environment, installing the packages after activation
 
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/customer_id.png">
 
-* http://localhost:5001/measure/query?From=2018-08-09&to=2018-08-16 Shows usage of a week for all meters. The format of the date should be "%Y-%m-%d".
+* http://localhost:5001/measure/query?From=2018-08-09&to=2018-08-16 There is a query that shows usages of a week for all meters. The format of the date should be "%Y-%m-%d".
 <img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allmeter.png">
+
+* http://localhost:5001/measure/query/eachM?eterID=2aea445&From=2018-08-09&to=2018-08-16 Shows usage of a week for all meters. The format of the date should be "%Y-%m-%d".
+<img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/each_meter.png">
 
 
