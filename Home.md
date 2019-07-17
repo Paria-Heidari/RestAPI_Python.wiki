@@ -44,7 +44,7 @@ Shows details of meters whose meter_id is "nsd99f".
 There is a query that shows usages of a week for all meters. The format of the date should be "%Y-%m-%d".
 <img width="900" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allmeter.png">
 
-* http://localhost:5001/measure/query/eachM?meterID=2aea445&From=2018-08-09&to=2018-08-16
+* http://localhost:5001/measure/query/eachM?meterID=2aea445&From=2018-08-13&to=2018-08-20
 The format of the date should be "%Y-%m-%d".
 <img width="900" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/each_meter.png">
 
