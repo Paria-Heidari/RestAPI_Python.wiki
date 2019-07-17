@@ -40,6 +40,6 @@ After creating the virtual environment, installing the packages after activation
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/customer_id.png">
 
 * http://localhost:5001/measure/query?From=2018-08-09&to=2018-08-16 Shows usage of a week for all meters. The format of the date should be "%Y-%m-%d".
-<img width="500" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allmeter.png">
+<img width="800" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allmeter.png">
 
 
