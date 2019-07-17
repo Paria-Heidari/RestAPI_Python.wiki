@@ -2,13 +2,13 @@ Welcome to the RestAPI_Python wiki!
 
 Requirments:
 
-* [Installing dependencies](#Installing-dependencies)
+* [Installing and importing dependencies](#Installing-and-importing-dependencies)
 * [Create a Virtual Environment](#create-a-virtual-environment)
 * [Create routes](#Create-routes)
 * [Postman](#Postman)
 
 
-# Installing dependencies
+# Installing and importing dependencies
 * Python
 * Flask
 * Flask-Restful
