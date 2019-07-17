@@ -31,8 +31,15 @@ After creating the virtual environment, installing the packages after activation
 
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allm.png">
 
-* http://localhost:5001/measure/meters/<m_id> Shows details of meters whose meter_id is 
+* http://localhost:5001/measure/meters/2aea445 Shows details of meters whose meter_id is "2aea444".
 
 <img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/meter_id.png">
+
+* http://localhost:5001/measure/meters/customer/nsd98f Shows details of meters whose meter_id is "nsd99f".
+
+<img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/customer_id.png">
+
+* http://localhost:5001/measure/query?From=2018-08-09&to=2018-08-16 Shows usage of a week for all meters. The format of the date should be "%Y-%m-%d".
+<img width="250" alt="all" src="https://github.com/Paria-he/RestAPI_Python/blob/master/img/allmeter.png">
 
 
