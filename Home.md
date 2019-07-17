@@ -3,8 +3,8 @@ Welcome to the RestAPI_Python wiki!
 Requirments:
 
 * [Installing dependencies](#Installing-dependencies)
-* [create a virtual environment](#create-a-virtual-environment)
-* [Creating an application](#Creating-an-application)
+* [Create a Virtual Environment](#create-a-virtual-environment)
+* [Create routes](#Create-routes)
 * [Debugging react-native code](#Debugging-react-native-code)
 * [Steps](#Steps)
 * [Creating Mobile ToDo App](#Creating-Mobile-ToDo-App)
@@ -17,12 +17,18 @@ Requirments:
 * Jsonify
 * datetime
 
-# Create a virtual environment
+# Create a Virtual Environment
 After creating the virtual environment, installing the packages after activation.
 
 * In the project directory
 > `virtualenv venv`
 > `source venv/bin/activate`
 > `pip install flask flask-jsonpify flask-sqlalchemy flask-restful`
+
+# Create routes
+
+* http://localhost:5001/measure/all Shows all the meters in an "in-memory array"
+
+<img width="300" alt="all" src="img/all.png">
 
 
